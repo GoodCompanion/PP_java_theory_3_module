@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "fbf4dad54e78d3f6",
+    "type": "split",
+    "children": [
+      {
+        "id": "04d9b72445f48f4a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "40e8af434a78a877",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Spring Framework/05_Security/Ревью 3 модуль.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ревью 3 модуль"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5ba50b013298b462",
+    "type": "split",
+    "children": [
+      {
+        "id": "2f2062dfc056b7bf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ff75aed504a5dce3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "e1c6278f2c3346d1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "fe4766d37eb02823",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c9357026ac6bfc1c",
+    "type": "split",
+    "children": [
+      {
+        "id": "6b386be3ad8fa2a4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5369955cc4553a82",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Spring Framework/01_Core_Concepts/IoC Container (Inversion of Control).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для IoC Container (Inversion of Control)"
+            }
+          },
+          {
+            "id": "dfa3cc1845c579b7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Spring Framework/05_Security/Ревью 3 модуль.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Ревью 3 модуль"
+            }
+          },
+          {
+            "id": "3c467a003ca37fa5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "b64e19aa0009cd9d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "30f67a0c54f9c375",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Spring Framework/05_Security/Ревью 3 модуль.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Ревью 3 модуль"
+            }
+          },
+          {
+            "id": "3790ae30eaa22882",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "30f67a0c54f9c375",
+  "lastOpenFiles": [
+    "Git",
+    "Новая папка",
+    "Spring Framework/05_Security/Ревью 3 модуль.md",
+    "Spring Framework/05_Security/Ревью PP 3 модуль.md",
+    "49. Каскады в Hibernate и в БД.md",
+    "11. Идемпотентные и безопасные методы HTTP.md",
+    "3. Что такое стартер и почему мы не пишем версии.md",
+    "1. Что такое Spring Boot и для чего он нужен.md",
+    "Без названия.canvas",
+    "RBAC (Role-Based Access Control).md",
+    "Spring Framework/05_Security/UserDetails.md",
+    "Spring Framework/05_Security/Principal.md",
+    "Spring Framework/05_Security/Авторизация.md",
+    "Spring Framework/05_Security/Аутентификация.md",
+    "Обработка ошибок в Spring (ControllerAdvice).md",
+    "Spring Framework/05_Security/Микросирвисы.md",
+    "CORS в Spring Boot.md",
+    "Spring Framework/05_Security/Spring Security.md",
+    "Spring Framework/05_Security/Authentication (объект).md",
+    "Spring Framework/05_Security/Редирект.md",
+    "Spring Framework/05_Security/Security - Способы защиты контроллера.md",
+    "Spring Framework/05_Security/Security - Кастомные фильтры.md",
+    "Spring Framework/05_Security/Security - Аннотации (PreAuthorize).md",
+    "OncePerRequestFilter.md",
+    "Spring Framework/05_Security/Security - Программная проверка.md",
+    "Spring Framework/05_Security/Security - URL-конфигурация (HttpSecurity).md",
+    "Spring Framework/05_Security/BasicAuthentication.md",
+    "Spring Framework/05_Security/InMemoryAuthentication.md",
+    "Spring Framework/01_Core_Concepts/IoC_Container",
+    "Spring Framework",
+    "Spring Framework/99_Resources",
+    "Spring Framework/07_Cloud_and_Microservices",
+    "Spring Framework/06_Testing",
+    "Spring Framework/05_Security",
+    "Spring Framework/04_Web_and_API",
+    "Spring Framework/03_Data_Access",
+    "Spring Framework/02_Spring_Boot"
+  ]
+}
